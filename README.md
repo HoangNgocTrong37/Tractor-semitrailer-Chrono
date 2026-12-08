@@ -55,12 +55,14 @@ Các phần khác của Chrono được lược bỏ: xe bánh xích, chất l�
 
 ## Chạy mô phỏng
 
-Cài PyChrono 10.0.0 (đã gồm dữ liệu và các module vehicle, sensor, irrlicht):
+- **Yêu cầu hệ thống, cài đặt, thiết lập VS Code, lỗi thường gặp:** xem [`docs/INSTALL.md`](docs/INSTALL.md). Tóm tắt: cần khoảng 4 GB trống trên ổ không phải ổ hệ thống; GPU NVIDIA chỉ bắt buộc khi dùng camera/LiDAR.
+- **Đặc điểm và hạn chế của mô hình Kraz, cách lấy tín hiệu:** xem [`docs/KRAZ_MODEL_NOTES.md`](docs/KRAZ_MODEL_NOTES.md).
+
+Cài nhanh bằng file môi trường của repo (PyChrono 10.0.0, đã gồm dữ liệu và các module vehicle, sensor, irrlicht):
 
 ```
-conda create -n chrono -c projectchrono -c conda-forge python=3.12 pychrono=10.0.0 matplotlib
-conda activate chrono
-python src/demos/python/vehicle/demo_VEH_SteeringController.py
+micromamba create -f environment.yml        # hoặc: conda env create -f environment.yml
+micromamba run -n chrono python src/demos/python/vehicle/demo_VEH_SteeringController.py
 ```
 
 Tài liệu API đúng phiên bản: <https://api.projectchrono.org/10.0.0/>. Chương nên đọc: `vehicle_overview.html`, `vehicle_chassis.html`, `wheeled_tire.html`, `wheeled_suspension.html`, `vehicle_terrain.html`, `vehicle_driver.html`.

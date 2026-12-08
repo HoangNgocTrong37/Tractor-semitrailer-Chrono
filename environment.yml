@@ -1,0 +1,11 @@
+# Môi trường Python để chạy các demo trong repo (PyChrono 10.0.0, khớp với mã nguồn tag 10.0.0)
+# Tạo môi trường:  micromamba create -f environment.yml     (hoặc: conda env create -f environment.yml)
+name: chrono
+channels:
+  - projectchrono
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pychrono=10.0.0
+  - numpy
+  - matplotlib
