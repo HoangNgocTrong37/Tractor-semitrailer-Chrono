@@ -1,0 +1,18 @@
+# Kết quả mô phỏng và dữ liệu đầu ra: không đưa lên repo
+results/
+output/
+*_output/
+DEMO_OUTPUT/
+*.csv
+*.npz
+*.mat
+log*/
+
+# Python / IDE
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# Công cụ cục bộ
+tools/micromamba.exe
